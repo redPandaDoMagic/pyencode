@@ -12,3 +12,6 @@ dist/
 .idea/
 .vscode/
 .DS_Store
+
+# 本地私用新手说明，不提交到仓库
+docs/新手流程.md
