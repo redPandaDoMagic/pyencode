@@ -127,6 +127,8 @@ python main.py
 
 完整的已测试版本组合（包括 pyautogui 的传递依赖）记录在 [`docs/验证记录.md`](docs/验证记录.md)。
 
+上述 `requirements-dev.txt` 与 `requirements-tools.txt` 已在全新临时虚拟环境中实际安装验证，并在该环境中通过 ruff 检查与全部 69 项测试。
+
 ## 重新打包 EXE
 
 ```powershell
