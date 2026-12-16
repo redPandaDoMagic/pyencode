@@ -1,0 +1,6 @@
+# Runtime dependencies for running from source.
+# Tested with Python 3.12.9 on Windows 10/11 x64.
+# Transitive dependencies of customtkinter are pinned to the tested versions.
+customtkinter==6.0.0
+darkdetect==0.8.0
+packaging==24.2

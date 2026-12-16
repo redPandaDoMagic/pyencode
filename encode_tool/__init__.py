@@ -1,0 +1,50 @@
+"""EncodeHashTool - 本地编解码与哈希桌面工具。"""
+
+from .core import (
+    CHUNK_SIZE,
+    MAX_BASE64_FILE_BYTES,
+    Base64FormatError,
+    EncodeHashError,
+    FileInfo,
+    FileReadError,
+    FileTooLargeError,
+    TextDecodingError,
+    TextEncodingError,
+    decode_base64_text,
+    decode_base64_to_bytes,
+    decode_base64url_text,
+    encode_base64,
+    encode_base64_text,
+    encode_base64url_text,
+    encode_file_base64,
+    format_file_size,
+    hash_file,
+    hash_text,
+    inspect_file,
+)
+
+__version__ = "1.0.0"
+
+__all__ = [
+    "__version__",
+    "CHUNK_SIZE",
+    "MAX_BASE64_FILE_BYTES",
+    "Base64FormatError",
+    "EncodeHashError",
+    "FileInfo",
+    "FileReadError",
+    "FileTooLargeError",
+    "TextDecodingError",
+    "TextEncodingError",
+    "decode_base64_text",
+    "decode_base64_to_bytes",
+    "decode_base64url_text",
+    "encode_base64",
+    "encode_base64_text",
+    "encode_base64url_text",
+    "encode_file_base64",
+    "format_file_size",
+    "hash_file",
+    "hash_text",
+    "inspect_file",
+]
