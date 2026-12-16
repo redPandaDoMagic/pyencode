@@ -13,6 +13,7 @@
 | 构建配置 | [`EncodeHashTool.spec`](EncodeHashTool.spec)、[`build.ps1`](build.ps1) | 可重复构建单文件 EXE |
 | 界面截图 | [`docs/screenshots/`](docs/screenshots) | 初始界面、文本结果、文件结果、编码 / 解码模式对比、大文件哈希 |
 | 验证记录 | [`docs/验证记录.md`](docs/验证记录.md) | 测试与 EXE 实测结果 |
+| 许可证 | [`LICENSE`](LICENSE)、[`NOTICE`](NOTICE) | Apache License 2.0 |
 | 预编译 EXE | GitHub Releases / 本地构建 | 源码仓库不提交 EXE、7z 等构建产物；可按下文步骤自行构建，发布版本通过 Releases 提供（如已发布） |
 
 ### EXE 信息
@@ -202,3 +203,7 @@ pyencode/
 - **无需联网**：所有计算在本机完成；界面明确标注“本地离线 · 数据不上传”。
 - **无自定义图标、无代码签名**：按需求使用 PyInstaller 默认图标；若 Windows SmartScreen 提示未知发布者，属于未签名程序的正常现象。
 - **仓库不提交二进制**：`dist/`（EXE、7z、校验文件）和 `build/` 均被 `.gitignore` 忽略；构建脚本可随时重新生成，发布时建议将 EXE 与 `SHA256SUMS.txt` 作为 GitHub Releases 附件。
+
+## 许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 授权，版权归 redPandaDoMagic 所有，详见 [`NOTICE`](NOTICE)。第三方依赖（Python、Tcl/Tk、CustomTkinter、PyInstaller 等）遵循各自许可证。
